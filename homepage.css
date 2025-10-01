@@ -1,0 +1,140 @@
+/* Reset e base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  padding: 20px;
+  color: #333333;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  font-size: 2.5em;
+  padding: 20px 0;
+  margin-bottom: 40px;
+  background-color: #0072B2;
+  /* azul acessível */
+  color: #ffffff;
+  /* texto branco para contraste */
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Container principal */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 50px 40px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  gap: 50px;
+}
+
+/* Texto centralizado verticalmente */
+.text-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-section h3 {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #222;
+  text-align: center;
+}
+
+/* Botões em coluna */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Botões grandes e com cores acessíveis */
+button {
+  padding: 15px 30px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  min-width: 140px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Estilos de botão acessíveis */
+#yesBtn {
+  background-color: #0072B2;
+  /* azul */
+}
+
+#yesBtn:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+#noBtn {
+  background-color: #E69F00;
+  /* laranja */
+}
+
+#noBtn:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+/* Mensagem que aparece após clicar */
+#message {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1.2em;
+  color: #111;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+/* Responsividade */
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .buttons {
+    width: 100%;
+    align-items: center;
+  }
+
+  button {
+    width: 80%;
+  }
+
+  #message {
+    text-align: center;
+    margin: 40px auto 0;
+    font-size: 1.2em;
+    font-weight: 600;
+    padding: 15px 25px;
+    max-width: 600px;
+    color: #F0AD4E;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: opacity 0.3s ease;
+  }
+
+}

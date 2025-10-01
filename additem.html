@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="additem.css" />
+  <title>Interactive Purchase List</title>
+</head>
+
+<body>
+  <header>
+    Purchase List
+  </header>
+
+  <section>
+    <form id="purchaseList">
+      <table id="menu">
+        <tr>
+          <td><label for="Name">Name</label></td>
+          <td><input type="text" id="name" placeholder="Enter item name" /></td>
+        </tr>
+        <tr>
+          <td><label for="Price">Price</label></td>
+          <td><input type="text" id="price" placeholder="Enter item price" /></td>
+        </tr>
+        <tr>
+          <td><label for="Category">Category</label></td>
+          <td><input type="text" id="category" placeholder="Enter item category" /></td>
+        </tr>
+        <tr>
+          <td><label for="Origin">Origin</label></td>
+          <td><input type="text" id="origin" placeholder="Enter item origin" /></td>
+        </tr>
+        <tr>
+          <td><label for="Batch">Batch</label></td>
+          <td><input type="text" id="batch" placeholder="Enter item batch" /></td>
+        </tr>
+        <tr>
+          <td><label for="Expiration Date">Expiration Date</label></td>
+          <td><input type="date" id="expirationDate" required /></td>
+        </tr>
+      </table>
+
+      <!-- Botão com ícone -->
+      <button id="addItem" type="submit">
+        <i class="fas fa-plus"></i> Add Item
+      </button>
+    </form>
+  </section>
+
+  <!-- Seu script -->
+  <script src="additem.js"></script>
+</body>
+
+</html>
