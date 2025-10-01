@@ -1,11 +1,8 @@
 let products = JSON.parse(localStorage.getItem("products")) || [];
 const tbody = document.getElementById("itemsList");
-
-// Pega cabeçalhos da tabela
 const headers = Array.from(document.querySelectorAll("#itemsTable thead th"))
   .map(th => th.textContent.trim());
 
-// Renderiza tabela
 function renderTable() {
   tbody.innerHTML = "";
 
@@ -37,7 +34,6 @@ function renderTable() {
   });
 }
 
-// Delegação de eventos
 tbody.addEventListener("click", (e) => {
   const target = e.target;
   const index = target.getAttribute("data-index");
@@ -57,7 +53,6 @@ tbody.addEventListener("click", (e) => {
   }
 });
 
-// Editar linha
 function startEditing(index) {
   const item = products[index];
   const tr = tbody.children[index];
@@ -87,7 +82,6 @@ function startEditing(index) {
   });
 }
 
-// Salvar edição
 function saveEdit(index) {
   const tr = tbody.children[index];
 
@@ -114,5 +108,4 @@ function saveEdit(index) {
   renderTable();
 }
 
-// Inicializa
 renderTable();

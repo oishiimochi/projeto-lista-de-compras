@@ -1,11 +1,9 @@
-/* Reset básico */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Fundo claro e fonte legível */
 body {
   font-family: Arial, sans-serif;
   background-color: #f5f5f5;
@@ -15,7 +13,6 @@ body {
   flex-direction: column;
 }
 
-/* Header com cor da homepage */
 header {
   background-color: #0072B2;
   color: white;
@@ -24,7 +21,6 @@ header {
   text-align: center;
 }
 
-/* Centraliza o formulário */
 section {
   flex: 1;
   display: flex;
@@ -33,7 +29,6 @@ section {
   padding: 40px 20px;
 }
 
-/* Card do formulário */
 form {
   background-color: white;
   padding: 40px;
@@ -43,13 +38,11 @@ form {
   max-width: 600px;
 }
 
-/* Tabela de inputs */
 #menu {
   width: 100%;
   border-spacing: 0 15px;
 }
 
-/* Labels alinhados */
 #menu td:first-child {
   text-align: right;
   padding-right: 10px;
@@ -57,7 +50,6 @@ form {
   width: 40%;
 }
 
-/* Inputs */
 input[type="text"],
 input[type="date"] {
   width: 100%;
@@ -67,7 +59,6 @@ input[type="date"] {
   font-size: 1em;
 }
 
-/* Botão com ícone */
 button#addItem {
   margin-top: 25px;
   background-color: #0072B2;
@@ -94,7 +85,6 @@ button i {
   font-size: 1em;
 }
 
-/* Responsividade */
 @media (max-width: 600px) {
   form {
     padding: 25px;

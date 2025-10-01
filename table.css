@@ -1,4 +1,3 @@
-/* RESET */
 * {
   margin: 0;
   padding: 0;
@@ -16,14 +15,12 @@ body {
   min-height: 100vh;
 }
 
-/* WRAPPER */
 .table-wrapper {
   width: 100%;
   max-width: 1000px;
   overflow-x: auto;
 }
 
-/* TABELA */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -38,7 +35,8 @@ thead {
   color: #fff;
 }
 
-th, td {
+th,
+td {
   padding: 14px;
   text-align: center;
   border-bottom: 1px solid #ddd;
@@ -55,7 +53,6 @@ td input {
   border-radius: 6px;
 }
 
-/* BOTÕES */
 button {
   padding: 8px 14px;
   border: none;
@@ -67,40 +64,68 @@ button {
   box-sizing: border-box;
 }
 
-.edit-btn { background-color: #0072B2; color: white; }
-.edit-btn:hover { background-color: #005a8c; transform: scale(1.05); }
+.edit-btn {
+  background-color: #0072B2;
+  color: white;
+}
 
-.remove-btn { background-color: #E69F00; color: white; }
-.remove-btn:hover { background-color: #cc8b00; transform: scale(1.05); }
+.edit-btn:hover {
+  background-color: #005a8c;
+  transform: scale(1.05);
+}
 
-.save-btn { background-color: #785EF0; color: white; }
-.save-btn:hover { background-color: #5e3ed1; transform: scale(1.05); }
+.remove-btn {
+  background-color: #E69F00;
+  color: white;
+}
 
-.cancel-btn { background-color: #DC267F; color: white; }
-.cancel-btn:hover { background-color: #b01f6a; transform: scale(1.05); }
+.remove-btn:hover {
+  background-color: #cc8b00;
+  transform: scale(1.05);
+}
 
-/* Ações lado a lado */
+.save-btn {
+  background-color: #785EF0;
+  color: white;
+}
+
+.save-btn:hover {
+  background-color: #5e3ed1;
+  transform: scale(1.05);
+}
+
+.cancel-btn {
+  background-color: #DC267F;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #b01f6a;
+  transform: scale(1.05);
+}
+
 .editing-actions {
   display: flex;
   justify-content: center;
   gap: 10px;
 }
 
-/* ======================
-   RESPONSIVO (MOBILE)
-   ====================== */
 @media (max-width: 768px) {
   body {
     padding: 20px 10px;
   }
 
-  table, thead, tbody, th, tr {
+  table,
+  thead,
+  tbody,
+  th,
+  tr {
     display: block;
     width: 100%;
   }
 
   thead {
-    display: none; /* esconde cabeçalho */
+    display: none;
   }
 
   tr {
@@ -108,7 +133,7 @@ button {
     margin-bottom: 15px;
     border-radius: 8px;
     padding: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
   }
 
   td {
@@ -132,7 +157,8 @@ button {
     border-bottom: none;
   }
 
-  td input, td button {
+  td input,
+  td button {
     flex: 2;
     max-width: 100%;
   }
